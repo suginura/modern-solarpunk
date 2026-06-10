@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "modern-solarpunk",
+	"version": "${version}",
+	"name": "Modern-Solarpunk",
+	"description": "A modern-era solarpunk Minecraft Fabric mod. ",
+	"authors": [
+		"suginura"
+	],
+	"contact": {
+		"sources": "https://github.com/suginura/modern-solarpunk"
+	},
+	"license": "MIT",
+	"icon": "assets/modern-solarpunk/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.suginura.modernsolarpunk.ModernSolarpunk"
+		],
+		"client": [
+			"io.github.suginura.modernsolarpunk.client.ModernSolarpunkClient"
+		],
+		"fabric-datagen": [
+			"io.github.suginura.modernsolarpunk.client.ModernSolarpunkDataGenerator"
+		]
+	},
+	"mixins": [
+		"modern-solarpunk.mixins.json",
+		{
+			"config": "modern-solarpunk.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
